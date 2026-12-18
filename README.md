@@ -12,7 +12,7 @@
 <br/><br/>
 
 <a href="https://github.com/PrnvCodr">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=750&lines=Engineering+ideas+into+reality.;Building+software.+Contributing+to+open+source.;Algorithms.+Systems.+Intelligence."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Engineering+%7C+Agentic+AI+%7C+Systems;Candidate+Master+%40+Codeforces;5-Star+%40+CodeChef+%7C+Knight+%40+LeetCode;Building+Intelligent+and+Scalable+Systems."/>
 </a>
 
 <br/>
@@ -47,13 +47,13 @@
 <tr>
 <td width="60%">
 
-Software Engineer with an interest in building intelligent, efficient and scalable software.
+Software Engineer focused on Agentic AI, database internals, intelligent systems and algorithmic problem solving.
 
 Computer Science at **IIIT Dharwad**.
 
-Interested in algorithms, software architecture, artificial intelligence and open-source engineering.
+Previously **Software Engineering Intern at Dentsu** and **Problem Setter at CodeChef**.
 
-**Codeforces Candidate Master — 1900+ peak rating.**
+**Candidate Master @ Codeforces | 5-Star @ CodeChef | Knight @ LeetCode**
 
 </td>
 <td width="40%">
@@ -62,8 +62,8 @@ Interested in algorithms, software architecture, artificial intelligence and ope
 NAME      Pranav Kashyap
 ROLE      Software Engineer
 BASE      India
-FOCUS     Engineering & AI
-EDITOR    VS Code
+FOCUS     AI & Systems
+DOMAIN    Software Engineering
 STATUS    Building
 ```
 
@@ -103,7 +103,7 @@ Building in public. Collaborating across repositories.
 | :--- | ---: |
 | Merged pull requests | [View contributions](https://github.com/pulls?q=is%3Apr+author%3APrnvCodr+-user%3APrnvCodr+is%3Amerged) |
 | Open pull requests | [View active work](https://github.com/pulls?q=is%3Apr+author%3APrnvCodr+-user%3APrnvCodr+is%3Aopen) |
-| Issues and discussions | [View issues](https://github.com/issues?q=is%3Aissue+author%3APrnvCodr+-user%3APrnvCodr) |
+| Issues | [View issues](https://github.com/issues?q=is%3Aissue+author%3APrnvCodr+-user%3APrnvCodr) |
 | Public repositories | [Explore repositories](https://github.com/PrnvCodr?tab=repositories) |
 
 <br/>
@@ -118,43 +118,60 @@ Building in public. Collaborating across repositories.
 <tr>
 <td width="25%"><b>Languages</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,ts&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts&theme=dark"/>
+<img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td><b>Frontend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark"/>
+<img src="https://img.shields.io/badge/Zustand-161B22?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td><b>Backend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
+<img src="https://img.shields.io/badge/Drogon-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Auth0-161B22?style=for-the-badge&logo=auth0"/>
+<img src="https://img.shields.io/badge/Mongoose-161B22?style=for-the-badge&logo=mongoose"/>
 </td>
 </tr>
 <tr>
 <td><b>Databases</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mongodb,redis&theme=dark"/>
+<img src="https://img.shields.io/badge/Qdrant-161B22?style=for-the-badge&logo=qdrant"/>
 </td>
 </tr>
 <tr>
 <td><b>AI / ML</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
+<img src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain"/>
+<img src="https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langgraph"/>
+<img src="https://img.shields.io/badge/Hybrid_RAG-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BM25-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RRF-161B22?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td><b>Infrastructure</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,vercel&theme=dark"/>
+<img src="https://img.shields.io/badge/Render-161B22?style=for-the-badge&logo=render"/>
+<img src="https://img.shields.io/badge/BullMQ-161B22?style=for-the-badge"/>
 </td>
 </tr>
 <tr>
 <td><b>Development</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=vscode,idea,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark"/>
+<img src="https://img.shields.io/badge/APIs-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DBMS-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Structures-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Algorithms-161B22?style=for-the-badge"/>
 </td>
 </tr>
 </table>
@@ -169,19 +186,41 @@ Building in public. Collaborating across repositories.
 
 <div align="center">
 
-<a href="https://github.com/PrnvCodr/OneStudios">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=PrnvCodr&repo=OneStudios&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D"/>
+<a href="https://github.com/PrnvCodr/Agentic_Course_Generator">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=PrnvCodr&repo=Agentic_Course_Generator&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D"/>
 </a>
-<a href="https://github.com/PrnvCodr/Cube_Solver">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=PrnvCodr&repo=Cube_Solver&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D"/>
+<a href="https://github.com/PrnvCodr/NovaDB_a_DB_in_Core_Cpp">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=PrnvCodr&repo=NovaDB_a_DB_in_Core_Cpp&bg_color=0D1117&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D"/>
 </a>
 
 </div>
 
 | Project | Domain |
 | :--- | :--- |
-| [OneStudios](https://github.com/PrnvCodr/OneStudios) | Software Engineering / AI |
-| [Rubik's Cube Solver](https://github.com/PrnvCodr/Cube_Solver) | Computer Vision / Algorithms |
+| [Agentic AI Course Generator](https://github.com/PrnvCodr/Agentic_Course_Generator) | Multi-Agent Orchestration / Hybrid RAG |
+| [NovaDB](https://github.com/PrnvCodr/NovaDB_a_DB_in_Core_Cpp) | Database Internals / C++20 / Systems Engineering |
+
+**Agentic AI Course Generator**
+
+Multi-agent course generation platform powered by LangGraph, LangChain and hybrid retrieval.
+
+- Generates 15+ lessons in under 12 seconds.
+- 4-agent orchestration pipeline with 92% structured output.
+- Hybrid RAG with MiniLM embeddings, BM25 and Qdrant.
+- Reduced manual course creation effort by over 98%.
+
+[Source Code](https://github.com/PrnvCodr/Agentic_Course_Generator) / [Live Application](https://course-generator-landing-page.vercel.app/)
+
+**NovaDB — Database Engine in Core C++**
+
+Zero-dependency database engine built from scratch using C++20.
+
+- 4KB slotted pages and 128-frame LRU buffer cache.
+- Write-ahead logging for crash recovery.
+- B+ Tree indexing and AST-based query planner.
+- Sub-millisecond lookup latency across 10,000+ records.
+
+[Source Code](https://github.com/PrnvCodr/NovaDB_a_DB_in_Core_Cpp) / [Live Application](https://novadblandingpage.vercel.app/)
 
 <div align="right">
 
@@ -201,23 +240,35 @@ Building in public. Collaborating across repositories.
 <tr>
 <td align="center" width="220">
 
-<h1>1723</h1>
+<h1>1900+</h1>
 
-CODEFORCES PEAK
+CODEFORCES
 
-</td>
-<td align="center" width="220">
+<b>Candidate Master</b>
 
-<h1>EXPERT</h1>
-
-CODEFORCES TITLE
+<sub>Top 200 in India</sub>
 
 </td>
 <td align="center" width="220">
 
-<h1>1000+</h1>
+<h1>2100+</h1>
 
-PROBLEMS SOLVED
+CODECHEF
+
+<b>5-Star</b>
+
+<sub>Global Rank 5</sub>
+
+</td>
+<td align="center" width="220">
+
+<h1>2000+</h1>
+
+LEETCODE
+
+<b>Knight</b>
+
+<sub>Top 3% Globally</sub>
 
 </td>
 </tr>
@@ -225,11 +276,31 @@ PROBLEMS SOLVED
 
 <br/>
 
+<a href="https://codeforces.com/profile/4lt_5hift_3lite">
 <img src="https://img.shields.io/badge/Codeforces-161B22?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Alt-Shift/">
 <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+</a>
+
+<a href="https://www.codechef.com/users/pranvkashyp122">
 <img src="https://img.shields.io/badge/CodeChef-161B22?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
 
 </div>
+
+<br/>
+
+| Competition | Achievement |
+| :--- | ---: |
+| CodeChef Rated Contest | **Global Rank 5** |
+| Meta Hacker Cup — Round 2 | **Global Rank 2,499** |
+| Meta Hacker Cup — Round 1 | **Global Rank 2,660** |
+| IICPC Prelims | **Rank 528 / 45,000** |
+| Adobe India Hackathon | **Top 1.5%** |
+| Flipkart GRID 8.0 | **Semi-Finalist** |
+| IAAC International Finals | **Silver Honour — Top 5%** |
 
 <br/>
 
@@ -287,6 +358,14 @@ PROBLEMS SOLVED
 
 <a href="https://github.com/PrnvCodr">
 <img src="https://img.shields.io/badge/GITHUB-PrnvCodr-161B22?style=for-the-badge&logo=github&labelColor=0D1117"/>
+</a>
+
+<a href="https://www.linkedin.com/in/pranav-kashyap122/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-161B22?style=for-the-badge&logo=linkedin&labelColor=0D1117"/>
+</a>
+
+<a href="mailto:pranavkashyap.official@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-161B22?style=for-the-badge&logo=gmail&labelColor=0D1117"/>
 </a>
 
 <br/><br/>
