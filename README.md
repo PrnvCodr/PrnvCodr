@@ -27,16 +27,5 @@
 
 <br/><br/>
 
-<a href="#open-source">OPEN SOURCE</a>
-&nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="#engineering-stack">STACK</a>
-&nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="#selected-work">PROJECTS</a>
-&nbsp;&nbsp;/&nbsp;&nbsp;
-<a href="#analytics">ANALYTICS</a>
-
 </div>
-
-<br/>
-
 ---
