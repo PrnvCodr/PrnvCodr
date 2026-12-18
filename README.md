@@ -53,7 +53,7 @@ Computer Science at **IIIT Dharwad**.
 
 Interested in algorithms, software architecture, artificial intelligence and open-source engineering.
 
-**Codeforces Expert — 1723 peak rating.**
+**Codeforces Candidate Master — 1900+ peak rating.**
 
 </td>
 <td width="40%">
