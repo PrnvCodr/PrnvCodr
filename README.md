@@ -28,3 +28,12 @@
 <br/><br/>
 
 </div>
+
+### Pull request follow-ups
+
+A read-only GitHub API tool for checking public pull requests across repositories. It puts requested changes and failing checks first. It requires Python 3 and an authenticated GitHub CLI.
+
+```sh
+python3 tools/pr_followups.py
+python3 tools/pr_followups.py --attention
+```
